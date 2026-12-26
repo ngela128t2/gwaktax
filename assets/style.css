@@ -74,6 +74,11 @@ p{margin:13px 0;line-height:1.85}
 .meta{color:var(--sub);font-size:13.5px}
 .lead{background:var(--bg-soft);border-left:3px solid var(--gold);padding:18px 24px;margin:22px 0}
 .lead p{margin:5px 0;color:var(--ink-2)}
+/* 소개(about) 본문 — 줄간격·글자크기 축소(데스크톱은 가볍게) */
+body[data-page="about"] .lead{padding:16px 22px;margin:20px 0}
+body[data-page="about"] .lead p{font-size:15.5px;line-height:1.66}
+body[data-page="about"] li{font-size:15.5px;line-height:1.6;margin:5px 0}
+body[data-page="about"] .svc-list .card p{line-height:1.5}
 .note{background:var(--warn-bg);border:1px solid var(--warn-line);color:#5c3f12;padding:14px 18px;border-radius:3px;margin:20px 0;font-size:14.5px}
 .note strong{color:var(--warn)}
 .card{background:#fff;border:1px solid var(--line);border-radius:4px;padding:24px;margin:16px 0}
@@ -345,6 +350,9 @@ footer.site .footer-copyright{margin-top:24px;font-size:11.5px;color:#6b747c;gri
   footer.site .footer-brand-col{grid-column:1/-1}
   .page-hero .wrap{padding-top:30px;padding-bottom:26px}
   .section-head{margin-bottom:20px}
+  body[data-page="about"] .lead{padding:13px 16px;margin:16px 0}
+  body[data-page="about"] .lead p{font-size:14.5px;line-height:1.56}
+  body[data-page="about"] li{font-size:14.5px;line-height:1.5;margin:4px 0}
 }
 @media(max-width:460px){
   .steps-grid{grid-template-columns:1fr}
@@ -354,5 +362,7 @@ footer.site .footer-copyright{margin-top:24px;font-size:11.5px;color:#6b747c;gri
   .page-hero .wrap{padding-top:22px;padding-bottom:20px}
   .section-head{margin-bottom:16px}
   .cta-band .wrap{padding-top:28px;padding-bottom:28px}
+  body[data-page="about"] .lead p{font-size:14px;line-height:1.52}
+  body[data-page="about"] li{font-size:14px;line-height:1.48}
 }
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}*{transition:none!important}}
