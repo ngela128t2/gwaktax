@@ -136,7 +136,7 @@ tbody th{font-weight:700;color:var(--ink)}
 .statement .st-body p:first-child{margin-top:0}
 
 /* ===== 영역(4) 이미지 카드 ===== */
-.area-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.area-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .area-card{display:flex;flex-direction:column;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden;transition:.25s}
 .area-card:hover{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 18px 40px rgba(17,22,27,.1)}
 .area-thumb{position:relative;height:160px;overflow:hidden;background:var(--dark)}
