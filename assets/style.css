@@ -163,6 +163,7 @@ tbody th{font-weight:700;color:var(--ink)}
 .stat p{margin:12px 0 0;font-size:13.5px;color:#9aa4ad;line-height:1.6}
 
 /* ===== 인사이트 이미지 카드 ===== */
+.insight-lead{max-width:760px;margin:-8px 0 26px;color:var(--sub);font-size:16px;line-height:1.7}
 .insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
 .insight-grid article{background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden;display:flex;flex-direction:column;transition:.2s}
 .insight-grid article:hover{border-color:var(--gold);box-shadow:0 14px 32px rgba(17,22,27,.1);transform:translateY(-3px)}
@@ -296,6 +297,15 @@ tbody th{font-weight:700;color:var(--ink)}
 .story .desk-link:hover{color:var(--gold)}
 .story[hidden]{display:none}
 .empty{padding:40px 0;color:var(--sub)}
+/* 인사이트 카드 그리드 (아카이브 목록 + 섹션 머리말) */
+.archive-grid{margin-top:6px;align-items:stretch}
+.grid-head{grid-column:1/-1;margin:16px 0 0}
+.grid-head:first-child{margin-top:0}
+.grid-head .eyebrow,.grid-head .kicker{margin-bottom:10px}
+.grid-head h2{font-size:24px;margin:0 0 8px}
+.grid-head p{color:var(--sub);font-size:15px;margin:0;max-width:760px;line-height:1.7}
+.grid-head[hidden]{display:none}
+.post-card[hidden]{display:none}
 
 /* ===== 푸터 (다크) ===== */
 footer.site{background:var(--dark);color:#aab3bb;border:0;padding:48px 0 32px;margin-top:0}

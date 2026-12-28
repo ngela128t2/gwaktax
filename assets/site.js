@@ -11,7 +11,17 @@
     'tax-structure': 'tax',
     'redevelopment-cashflow': 'tax',
     'management-decision': 'management',
-    'rehab-going-concern': 'rehab'
+    'rehab-going-concern': 'rehab',
+    // 개인사업자 가이드 연재 — 상단 메뉴에서 '세무'를 활성화
+    'income-tax-guide': 'tax',
+    'vat-guide': 'tax',
+    'tax-calendar': 'tax',
+    'expense-evidence': 'tax',
+    'tax-saving-guide': 'tax',
+    'business-account': 'tax',
+    'simplified-vs-general': 'tax',
+    'compliance-confirmation': 'tax',
+    'incorporation': 'tax'
   };
   var active = topicOf[page] || page;
 
