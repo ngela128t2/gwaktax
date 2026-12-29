@@ -353,7 +353,7 @@ footer.site .footer-copyright{margin-top:24px;font-size:11.5px;color:#6b747c;gri
   .about-media img{height:340px}
   .article-grid{display:flex;flex-direction:column;gap:26px}
   .article-toc{position:static;width:100%;order:0;border-left:0;border:1px solid var(--line-2);padding:18px 20px;background:var(--bg-soft)}
-  .article-body{order:1;max-width:none}
+  .article-body{order:1;max-width:none;width:100%;min-width:0}
   .story{grid-template-columns:1fr;gap:10px}
   .svc-list{grid-template-columns:1fr}
   footer.site .wrap{grid-template-columns:1fr 1fr}
