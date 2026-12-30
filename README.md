@@ -22,6 +22,7 @@ services/
 posts/
   index.html                  인사이트 아카이브 (회계/세무/경영/회생 필터·검색)
   accounting-closing.html · tax-structure.html · management-decision.html · rehab-going-concern.html
+  year-end-tax-2026-*.html    2026년 귀속 연말정산 시리즈 5편 (deadline · changes · family · housing · schedule)
 pages/
   about.html                  곽송 공인회계사 약력 (박사논문 제외)
   contact.html · privacy.html
