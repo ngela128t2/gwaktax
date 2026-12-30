@@ -26,7 +26,10 @@ TOPIC_OF = {
     **dict.fromkeys(
         ["tax-structure", "redevelopment-cashflow", "income-tax-guide", "vat-guide",
          "tax-calendar", "expense-evidence", "tax-saving-guide", "business-account",
-         "simplified-vs-general", "compliance-confirmation", "incorporation"], "tax"),
+         "simplified-vs-general", "compliance-confirmation", "incorporation",
+         "year-end-tax-2026-deadline", "year-end-tax-2026-changes",
+         "year-end-tax-2026-family", "year-end-tax-2026-housing",
+         "year-end-tax-2026-schedule"], "tax"),
 }
 
 

@@ -254,11 +254,11 @@ tbody th{font-weight:700;color:var(--ink)}
 .article-deck{font-size:19px;line-height:1.6;color:var(--sub);max-width:820px;margin:0;font-weight:300}
 .article-byline{font-size:13px;margin-top:20px;color:var(--faint);letter-spacing:.02em}
 .article-grid{display:grid;grid-template-columns:minmax(0,700px) minmax(200px,1fr);gap:44px;margin-top:0;align-items:start}
-.article-toc{grid-column:2;position:sticky;top:104px;padding-left:28px;border-left:1px solid var(--line-2)}
+.article-toc{grid-column:2;grid-row:1;position:sticky;top:104px;padding-left:28px;border-left:1px solid var(--line-2)}
 .article-toc>p{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:0 0 16px}
 .article-toc>a{display:block;font-size:14px;line-height:1.5;margin:12px 0;color:var(--sub);text-decoration:none}
 .article-toc>a:hover{color:var(--ink)}
-.article-body{grid-column:1;max-width:700px;color:var(--ink-2);word-break:normal;overflow-wrap:break-word}
+.article-body{grid-column:1;grid-row:1;max-width:700px;color:var(--ink-2);word-break:normal;overflow-wrap:break-word}
 .article-body .article-intro{font-size:18px;line-height:1.85;color:var(--ink);font-weight:420}
 .article-body p{font-size:16.5px;line-height:1.9;margin:0 0 20px}
 .article-body h2{font-size:23px;font-weight:800;letter-spacing:-.025em;line-height:1.35;margin:36px 0 15px}
@@ -307,6 +307,30 @@ tbody th{font-weight:700;color:var(--ink)}
 .grid-head[hidden]{display:none}
 .post-card[hidden]{display:none}
 
+/* ===== 연재 묶음 (글 안의 시리즈 안내 · 목록의 촘촘한 카드) ===== */
+.series-nav{border:1px solid var(--line-2);padding:16px 20px;margin-bottom:22px}
+.article-body .series-nav>p{font-size:13px;font-weight:700;color:var(--ink);line-height:1.5;margin:0 0 8px}
+.article-body .series-nav ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px;line-height:1.7}
+.article-body .series-nav li{color:var(--sub);margin:0}
+.series-nav span{color:var(--gold);font-weight:700;margin-right:6px}
+.series-nav a{color:var(--sub);text-decoration:none}
+.series-nav a:hover{color:var(--gold)}
+.article-body .series-nav li[aria-current]{color:var(--ink);font-weight:700}
+.series-pager{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:34px}
+.series-pager a{border:1px solid var(--line-2);padding:14px 18px;font-size:15px;font-weight:700;line-height:1.45;color:var(--ink);text-decoration:none}
+.series-pager a:hover{border-color:var(--gold)}
+.series-pager a:only-child{grid-column:1/-1}
+.series-pager span{display:block;font-size:12px;font-weight:400;color:var(--faint);margin-bottom:4px}
+.series-pager .next{text-align:right}
+table.fit{min-width:0;font-size:13.5px}
+.series-strip{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.series-strip:not(:has(.post-card:not([hidden]))){display:none}
+.insight-grid .series-strip .post-card{border-top:3px solid var(--gold)}
+.insight-grid .series-strip .ins-body{padding:16px 16px 18px}
+.insight-grid .series-strip .kicker{margin-bottom:6px}
+.insight-grid .series-strip h3{font-size:17px;margin-bottom:6px}
+.insight-grid .series-strip p{font-size:13.5px;line-height:1.55}
+
 /* ===== 푸터 (다크) ===== */
 footer.site{background:var(--dark);color:#aab3bb;border:0;padding:48px 0 32px;margin-top:0}
 footer.site .wrap{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px}
@@ -326,6 +350,8 @@ footer.site .footer-copyright{margin-top:24px;font-size:11.5px;color:#6b747c;gri
   .area-grid{grid-template-columns:repeat(2,1fr)}
   .stats{grid-template-columns:repeat(2,1fr);gap:30px}
   .insight-grid{grid-template-columns:repeat(2,1fr)}
+  .series-strip{grid-template-columns:repeat(2,1fr);gap:12px}
+  .series-strip .post-card:first-child:nth-last-child(odd){grid-column:1/-1}
   .statement{grid-template-columns:1fr;gap:24px}
   .about-split{grid-template-columns:1fr;gap:34px}
   .about-media img{height:420px}
@@ -352,6 +378,8 @@ footer.site .footer-copyright{margin-top:24px;font-size:11.5px;color:#6b747c;gri
   .cta-band .wrap{flex-direction:column;align-items:flex-start;padding-top:36px;padding-bottom:36px}
   .about-media img{height:340px}
   .article-grid{display:flex;flex-direction:column;gap:26px}
+  table.fit{font-size:13px}
+  table.fit th,table.fit td{padding:9px 10px}
   .article-toc{position:static;width:100%;order:0;border-left:0;border:1px solid var(--line-2);padding:18px 20px;background:var(--bg-soft)}
   .article-body{order:1;max-width:none;width:100%;min-width:0}
   .story{grid-template-columns:1fr;gap:10px}
